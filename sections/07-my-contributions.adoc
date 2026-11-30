@@ -1,6 +1,6 @@
 == My Contributions
 
-Fourteen pull requests across six modules, plus one documentation PR. All are open and currently under review (see <<_challenges>>).
+Fourteen pull requests across six modules, plus one documentation PR. All fourteen have merged into `apache/fineract` `develop` (see <<_challenges>> for what it took to get there).
 
 [cols="1,2,3,1",options="header"]
 |===
