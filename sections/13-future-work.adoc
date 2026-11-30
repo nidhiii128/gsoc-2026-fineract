@@ -10,5 +10,5 @@ Once those land, remaining modules (Loans, Savings, Charges, ...) can follow the
 .CI note
 [NOTE]
 ====
-The `WorkingCapitalDiscountFeeAmortizationAdjustment` E2E feature fails on some shards. Verified locally that the failure reproduces on stock `upstream/develop` — not caused by my PRs.
+During review, the `WorkingCapitalDiscountFeeAmortizationAdjustment` E2E feature failed on some shards. Verified locally at the time that the failure reproduced on stock `upstream/develop` too — not caused by these PRs.
 ====
