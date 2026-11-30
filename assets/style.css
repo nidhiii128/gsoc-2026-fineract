@@ -431,7 +431,7 @@ body.toc2 { padding-left: 0 !important; }
 }
 .footer-grid {
   max-width: 1280px; margin: 0 auto;
-  display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px;
+  display: grid; grid-template-columns: 1.8fr 1fr 1fr 1.6fr; gap: 40px;
   font-size: 13.5px;
 }
 .footer-grid h4 { color: white; font-size: 13px; margin: 0 0 14px; text-transform: uppercase; letter-spacing: 1px; }

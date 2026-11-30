@@ -370,7 +370,7 @@ include::sections/15-acknowledgements.adoc[]
     </div>
     <div>
       <div class="footer-brand-row">
-        <img src="images/apache-feather.svg" alt="" style="height:30px;width:auto;"/>
+        <img src="images/apache-feather.svg" alt="" style="height:44px;width:auto;flex-shrink:0;"/>
         <h4>Apache Software Foundation</h4>
       </div>
       <ul>
